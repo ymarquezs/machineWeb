@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NexusML | Inteligencia Artificial y Machine Learning</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  
+  <link rel="stylesheet" href="../styles/styles.css " />
+</head>
+<body>
+
+  <div class="glow-bg"></div>
+
+  <header class="navbar">
+    <div class="container nav-container">
+      <div class="logo">
+        <i data-lucide="cpu" class="icon-brand"></i>
+        <span>NexusML</span>
+      </div>
+      <nav class="nav-links">
+        <a href="#soluciones">Soluciones</a>
+        <a href="#demo">Demostración</a>
+        <a href="#modelos">Modelos</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+      <a href="#demo" class="btn btn-primary nav-btn">Probar Demo</a>
+    </div>
+  </header>
+
+  <section class="hero-section">
+    <div class="container hero-content">
+      <div class="badge">
+        <i data-lucide="sparkles"></i>
+        <span>Modelos LLM & Visión Computarizada</span>
+      </div>
+      <h1 class="hero-title">
+        Acelera tus proyectos con <br />
+        <span class="gradient-text">Machine Learning de Alta Precisión</span>
+      </h1>
+      <p class="hero-description">
+        Despliega pipelines predictivos, visión artificial y procesamiento de lenguaje natural optimizados para entornos de producción de baja latencia.
+      </p>
+      <div class="hero-actions">
+        <a href="#demo" class="btn btn-primary">
+          Comenzar Ahora <i data-lucide="arrow-right"></i>
+        </a>
+        <a href="#soluciones" class="btn btn-secondary">Explorar Soluciones</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="soluciones" class="features-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Capacidades</span>
+        <h2>Arquitecturas y Modelos SOTA</h2>
+      </div>
+
+      <div class="grid-cards">
+        <article class="card">
+          <div class="card-icon">
+            <i data-lucide="scan"></i>
+          </div>
+          <h3>Visión Artificial</h3>
+          <p>Segmentación semántica, detección de anomalías y reconocimiento facial optimizados para edge computing.</p>
+        </article>
+
+        <article class="card">
+          <div class="card-icon">
+            <i data-lucide="message-square-text"></i>
+          </div>
+          <h3>NLP & Sistemas RAG</h3>
+          <p>Pipelines avanzados de embeddings vectoriales, fine-tuning y agentes conversacionales especializados.</p>
+        </article>
+
+        <article class="card">
+          <div class="card-icon">
+            <i data-lucide="trending-up"></i>
+          </div>
+          <h3>Análisis Predictivo</h3>
+          <p>Modelos robustos para pronóstico de series temporales, clustering dinámico y detección de fraudes en tiempo real.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="demo" class="demo-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Inferencia en Vivo</span>
+        <h2>Clasificador de Sentimiento</h2>
+      </div>
+
+      <div class="demo-box">
+        <label for="inputText" class="form-label">Ingresa un texto o reseña técnica:</label>
+        <textarea id="inputText" rows="3" class="form-textarea" placeholder="Ej: La precisión del pipeline y la optimización de latencia superaron las expectativas."></textarea>
+        
+        <div class="demo-footer">
+          <span class="model-tag">Modelo: BERT-Sentiment-Distil</span>
+          <button id="btnAnalyze" class="btn btn-primary">
+            <i data-lucide="play"></i> Analizar Sentimiento
+          </button>
+        </div>
+
+        <div id="resultBox" class="result-card is-hidden">
+          <div class="result-header">
+            <span class="result-label">Predicción:</span>
+            <span id="labelResult" class="result-status">--</span>
+          </div>
+          <div class="progress-bar-bg">
+            <div id="probBar" class="progress-bar-fill"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer id="contacto" class="footer">
+    <div class="container footer-content">
+      <div class="logo">
+        <i data-lucide="cpu" class="icon-brand"></i>
+        <span>NexusML</span>
+      </div>
+      <p class="copyright">© 2026 NexusML. Todos los derechos reservados.</p>
+      <div class="social-links">
+        <a href="#"><i data-lucide="github"></i></a>
+        <a href="#"><i data-lucide="twitter"></i></a>
+        <a href="#"><i data-lucide="linkedin"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/app.js"></script>
+</body>
+</html>
